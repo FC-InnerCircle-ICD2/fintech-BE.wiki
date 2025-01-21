@@ -11,6 +11,8 @@
 - feature → release pull request 단계에서 1개의 reject 나 코멘트 없이 3개 이상의 approval 을 가질 시 release 로 merge 가 가능하다.
 - release → master pull request 단계에서는, 이미 release pull request 에서 승인이 충분히 이루어졌다는 가정 하에  1개의 approval 을 가질 시 merge 가 가능하다.
 
+---
+
 ## 코딩 컨벤션
 
 ---
@@ -67,6 +69,8 @@
 
 https://kotlinlang.org/docs/coding-conventions.html
 
+---
+
 ### DB 컨벤션
 
 ---
@@ -90,12 +94,16 @@ https://kotlinlang.org/docs/coding-conventions.html
     - jpa 에서 자동으로 생성 되는 네이밍 룰 가져감
     - `idx_[Column_Name]-[Column-Name]-[Column-Name]`
 
+---
+
 ## 프로젝트 아키텍쳐 및 디렉토리 구조 설정
 
 ---
 
 - Layerd Architecture (Prototye MVP)
     -
+
+---
 
 ## 이름 컨벤션
 
