@@ -1,7 +1,5 @@
 ## Github 브랜치 관리 전략
 
----
-
 - 기본 리파지토리 구성은 feature → release → master (hotfix) 로 정한다.
 1. ***feature*** : 티켓 단위로 구분된 작업단위의 브랜치
 2. ***release*** : 본질적으로는 master 브랜치에 반영 전, 버저닝을 관리하는 브랜치로 사용하고 싶지만 MVP 단계에서, 또 현재 프로젝트 상황에서는 본 브랜치의 역할은 pull request 를 통한 코드 검증으로 제한함.
@@ -14,8 +12,6 @@
 ---
 
 ## 코딩 컨벤션
-
----
 
 - 패키지명 무조건 소문자
 - 클래스명 파스칼 케이스
@@ -73,8 +69,6 @@ https://kotlinlang.org/docs/coding-conventions.html
 
 ### DB 컨벤션
 
----
-
 - db 이름도 스네이크 케이스
 - 테이블 네이밍은 스네이크 케이스
 - 컬럼 네이밍은 스네이크 케이스
@@ -98,13 +92,9 @@ https://kotlinlang.org/docs/coding-conventions.html
 
 ## 프로젝트 아키텍쳐 및 디렉토리 구조 설정
 
----
-
 - Layerd Architecture (Prototye MVP)
     -
 
 ---
 
 ## 이름 컨벤션
-
----
