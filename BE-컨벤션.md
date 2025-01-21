@@ -67,7 +67,7 @@ https://kotlinlang.org/docs/coding-conventions.html
 
 ---
 
-### DB 컨벤션
+## DB 컨벤션
 
 - db 이름도 스네이크 케이스
 - 테이블 네이밍은 스네이크 케이스
