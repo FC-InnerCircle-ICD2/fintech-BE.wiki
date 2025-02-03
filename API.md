@@ -13,9 +13,18 @@ Authorization: Basic base64({token}:)
 #### postman 사용시
 Authorization 탭 -> Auth Type 선택창에서 Basic Auth 선택 -> Username에 발급받은 token 입력 -> Password는 빈칸으로 설정 -> send 버튼을 눌러 request
 
+#### swagger 사용시
+
+![스크린샷 2025-02-04 오전 1 16 26](https://github.com/user-attachments/assets/2fedfe02-0683-464e-b801-e06300e6f18a)
+- 우측 초록색 Authorize 버튼 클릭
+
+![스크린샷 2025-02-04 오전 1 16 56](https://github.com/user-attachments/assets/f0c8069c-ba9c-4f6e-8bd8-81cbeab1d276)
+- Username에 'pay200' 입력 후 Authorize 눌러 확인 > close 버튼 눌러 완료한 뒤 api 호출하시면 됩니다.
+
 ### 개발
 - 개발 편의성을 위해 지정된 token으로 보내주시면 인증 에러가 발생하지 않습니다
 ``` 
 token : pay200
 Authorization: Basic cGF5MjAwOg==
 ```
+
