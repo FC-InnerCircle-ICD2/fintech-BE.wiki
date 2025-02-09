@@ -80,7 +80,7 @@
 - [🔀 Git 워크플로우](./Development-Guide/Git-Workflow)
 - [⚙️ CI/CD 파이프라인 설명](./Development-Guide/CI-CD-Pipeline)
 - [📏 Code Convention](./Development-Guide/Code-Convention)
-- [📝 Commit Message Guidelines](./Development-Guide/Commit-Message-Guidelines)
+- [📝 Commit Message Guidelines](./📝-Commit-Message-Guidelines)
 
 </div>
 </details>
