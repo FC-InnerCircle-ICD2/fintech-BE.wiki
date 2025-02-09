@@ -33,7 +33,7 @@
 <summary>📜 Decision Records (ADR)</summary>
 <div markdown="1">
 
-- [⚙️ 기술적 의사결정 히스토리](./Decision-Records/Technical-Decisions)
+- [⚙️ 기술적 의사결정 히스토리]
   - [▶️ 2025.02.08](./▶%EF%B8%8F-2025.02.08)
 - [📋 대안 검토 및 선택 이유](./Decision-Records/Alternatives)
 - [🔮 향후 개선 사항 논의](./Decision-Records/Future-Considerations)
