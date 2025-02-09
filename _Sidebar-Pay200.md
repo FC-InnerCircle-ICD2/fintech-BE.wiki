@@ -56,7 +56,7 @@
 <div markdown="1">
 
 - [🔑 인증 및 인가 구조](./Security/Authentication-and-Authorization)
-- [🗄️ 인증 및 인가 가이드](./Security/Data-Security-Policy)
+- [🗄️ 인증 및 인가 가이드](./🗄%EF%B8%8F-인증-및-인가-가이드)
 
 </div>
 </details>
