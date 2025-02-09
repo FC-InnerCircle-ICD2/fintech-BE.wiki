@@ -1,6 +1,6 @@
 # 💳 Pay200
 
-<details>
+<details open>
 <summary>🏠 Project Overview</summary>
 <div markdown="1">
 
@@ -13,7 +13,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>🔍 Domain Knowledge</summary>
 <div markdown="1">
 
@@ -29,18 +29,19 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>📜 Decision Records (ADR)</summary>
 <div markdown="1">
 
 - [⚙️ 기술적 의사결정 히스토리](./Decision-Records/Technical-Decisions)
+  - [▶️ 2025.02.08](./Domain-Knowledge/Database-Design/ERD)
 - [📋 대안 검토 및 선택 이유](./Decision-Records/Alternatives)
 - [🔮 향후 개선 사항 논의](./Decision-Records/Future-Considerations)
 
 </div>
 </details>
 
-<details>
+<details open>
 <summary>❗ Error Handling</summary>
 <div markdown="1">
 
@@ -51,7 +52,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>🔐 Security</summary>
 <div markdown="1">
 
@@ -61,7 +62,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>⚡ Performance</summary>
 <div markdown="1">
 
@@ -72,7 +73,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>👩‍💻 Development Guide</summary>
 <div markdown="1">
 
@@ -85,7 +86,7 @@
 </div>
 </details>
 
-<details>
+<details open>
 <summary>🎯 Mentoring</summary>
 <div markdown="1">
 
