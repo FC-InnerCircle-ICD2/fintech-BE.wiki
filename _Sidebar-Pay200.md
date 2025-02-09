@@ -78,7 +78,7 @@
 <div markdown="1">
 
 - [🖥️ 개발 환경 설정](./Development-Guide/Environment-Setup)
-  - [▶️ SDK & 앱 실행하는 방법](./Domain-Knowledge/Database-Design/ERD)
+  - [▶️ SDK & 앱 실행하는 방법](./▶%EF%B8%8F-SDK-&-앱-실행하는-방법)
 - [🔀 Git 워크플로우](./Development-Guide/Git-Workflow)
 - [⚙️ CI/CD 파이프라인 설명](./Development-Guide/CI-CD-Pipeline)
 - [📏 Code Convention](./📏-Code-Convention)
