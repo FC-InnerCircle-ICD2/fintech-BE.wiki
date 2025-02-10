@@ -8,7 +8,7 @@
 - [작성중🚀 Key Features](./Project-Overview/Key-Features)
 - [작성중🗂️ Architecture](./Project-Overview/System-Architecture)
 - [☁️ Infrastructure](./☁%EF%B8%8F-Infrastructure)
-- [작성중📦 Deployment Guide](./Project-Overview/Deployment-Guide)
+- [작성중📦 Deployment Guide](./📦-Deployment-Guide)
 
 </div>
 </details>
