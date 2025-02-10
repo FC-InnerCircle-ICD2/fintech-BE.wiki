@@ -57,7 +57,7 @@
 <summary>🔐 Security</summary>
 <div markdown="1">
 
-- 🔑 인증 및 인가 구조
+- [🔑 인증 및 인가 구조](./)
 - [🗄️ 상점용 api 인증 및 인가 가이드](./🗄%EF%B8%8F-인증-및-인가-가이드)
 
 </div>
