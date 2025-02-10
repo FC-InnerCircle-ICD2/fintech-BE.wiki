@@ -7,7 +7,7 @@
 - [📄 Introduction](./📄-Introduction)
 - [🚀 Key Features](./Project-Overview/Key-Features)
 - [🗂️ Architecture](./Project-Overview/System-Architecture)
-- [☁️ Infrastructure](./Project-Overview/Infrastructure)
+- [☁️ Infrastructure](./☁%EF%B8%8F-Infrastructure)
 - [📦 Deployment Guide](./Project-Overview/Deployment-Guide)
 
 </div>
