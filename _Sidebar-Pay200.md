@@ -21,7 +21,7 @@
 - [🔗 Sequence Diagrams](./🔗-Sequence-Diagrams)
 - [작성중 🔄 State Diagrams](./Domain-Knowledge/State-Diagrams)
 - [작성중 📥 Data Flow Diagrams (DFD)](./Domain-Knowledge/Data-Flow-Diagrams)
-- [작성중 🗃️ Database Design](./Domain-Knowledge/Database-Design)
+- 🗃️ Database Design
   - [작성중 📐 ERD](./Domain-Knowledge/Database-Design/ERD)
   - [작성중 📊 데이터 모델 설명](./Domain-Knowledge/Database-Design/Data-Model)
   - [작성중 ⚡ 마이그레이션 전략](./Domain-Knowledge/Database-Design/Migration-Strategy)
