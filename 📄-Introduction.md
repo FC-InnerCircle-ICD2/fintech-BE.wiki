@@ -21,3 +21,11 @@
 <img src="https://img.shields.io/badge/amazonroute53-8C4FFF?style=for-the-badge&logo=amazonroute53&logoColor=white">
 <img src="https://img.shields.io/badge/awssecretsmanager-DD344C?style=for-the-badge&logo=awssecretsmanager&logoColor=white">
 <img src="https://img.shields.io/badge/amazonwebservices-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white">
+
+# 팀원 소개
+## Team
+|<img src="https://avatars.githubusercontent.com/u/29060626?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/101415950?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/115457023?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/15000594?v=4" width="150" height="150"/>|<img src="https://avatars.githubusercontent.com/u/72903623?v=4" width="150" height="150"/>|
+|:-:|:-:|:-:|:-:|:-:|
+|Raemin Kang<br/>[@Raemerrr](https://github.com/Raemerrr)|JHLee<br/>[@InvestLee](https://github.com/InvestLee)|youable<br/>[@youabledev](https://github.com/youabledev)|gentledot<br/>[@GentleDot](https://github.com/GentleDot)|[@behappyleee](https://github.com/behappyleee)|
+
+<sub>[Table made by TIT](https://team-info-table.seondal.kr/)</sub>
