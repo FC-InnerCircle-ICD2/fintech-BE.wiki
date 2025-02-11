@@ -78,7 +78,7 @@
 <summary>👩‍💻 Development Guide</summary>
 <div markdown="1">
 
-- [작성중🖥️ 개발 환경 설정](./Development-Guide/Environment-Setup)
+- 🖥️ 개발 환경 설정
   - [▶️ SDK & 앱 실행하는 방법](./▶%EF%B8%8F-SDK-&-앱-실행하는-방법)
 - [작성중🔀 Git 워크플로우](./Development-Guide/Git-Workflow)
 - [작성중⚙️ CI/CD 파이프라인 설명](./Development-Guide/CI-CD-Pipeline)
