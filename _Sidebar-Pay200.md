@@ -17,7 +17,7 @@
 <summary>🔍 Domain Knowledge</summary>
 <div markdown="1">
 
-- [작성중🧩 핵심 도메인 설명](./🧩-핵심-도메인-설명)
+- [🧩 핵심 도메인 설명](./🧩-핵심-도메인-설명)
 - [🔗 Sequence Diagrams](./🔗-Sequence-Diagrams)
 - [작성중🔄 State Diagrams](./Domain-Knowledge/State-Diagrams)
 - [작성중📥 Data Flow Diagrams (DFD)](./Domain-Knowledge/Data-Flow-Diagrams)
