@@ -4,7 +4,7 @@
 <summary>🏠 Project Overview</summary>
 <div markdown="1">
 
-- [작성중 📄 Introduction](./📄-Introduction)
+- [📄 Introduction](./📄-Introduction)
 - [🚀 Key Features](./🚀-Key-Features)
 - [작성중 🗂️ Architecture](./Project-Overview/System-Architecture)
 - [☁️ Infrastructure](./☁%EF%B8%8F-Infrastructure)
