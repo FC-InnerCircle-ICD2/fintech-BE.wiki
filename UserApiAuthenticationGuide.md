@@ -15,7 +15,7 @@ API 사용 시 Swagger 에 아래 토큰 (만료 기간이 없는 토큰임)값�
 > curl -X 'POST' \
 >   'http://localhost:10001/api/v1/p/user/authentication' \
 >   -H 'accept: application/json;charset=UTF-8' \
->   -H 'Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiIyOTM4NDc1NjIzNDI4NzQyMzkiLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTczOTI4NzQzN30.jigVOsC46oOlpheh57VVa22P6LTo8lE
+>   -H 'Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiIyOTM4NDc1NjIzNDI4NzQyMzkiLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTczOTI4NzQzN30.jigVOsC46oOlpheh57VVa22P6LTo8lE7SCRuspTI5KaI63QB0u7pUSrvl2GftF_t
 
 
 
