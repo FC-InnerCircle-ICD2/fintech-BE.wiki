@@ -1,5 +1,5 @@
 `/api/v1/p/user/**` 
-API 사용 시 Swagger 에 토큰 값을 넣어야 회원 API 사용 가능
+API 사용 시 Swagger 에 아래 토큰 (만료 기간이 없는 토큰임)값을 넣어야 회원 API 사용 가능
 
 `eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiIyOTM4NDc1NjIzNDI4NzQyMzkiLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTczOTI4NzQzN30.jigVOsC46oOlpheh57VVa22P6LTo8lE7SCRuspTI5KaI63QB0u7pUSrvl2GftF_t`
 
