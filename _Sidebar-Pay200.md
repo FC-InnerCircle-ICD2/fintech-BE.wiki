@@ -59,7 +59,7 @@
 
 - [🔑 인증 및 인가 구조](./)
 - [🗄️ 상점용 api 인증 및 인가 가이드](./🗄%EF%B8%8F-상점용-인증-및-인가-가이드)
-- [UserApiAuthenticationGuide](./)
+- [🔑 회원 API 인증 및 인가 구조](./UserApiAuthenticationGuide)
 
 </div>
 </details>
