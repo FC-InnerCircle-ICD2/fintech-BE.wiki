@@ -1,21 +1,16 @@
-`/api/v1/p/user/**` 
-API 사용 시 Swagger 에 아래 토큰 (만료 기간이 없는 토큰임)값을 넣어야 회원 API 사용 가능
+`/api/v1/p/user/** API Token 사용 방법` 
 
-`eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiIyOTM4NDc1NjIzNDI4NzQyMzkiLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTczOTI4NzQzN30.jigVOsC46oOlpheh57VVa22P6LTo8lE7SCRuspTI5KaI63QB0u7pUSrvl2GftF_t`
+## 1) Login 먼저 수행
 
-![스크린샷 2025-02-12 오후 8 38 26](https://github.com/user-attachments/assets/9c9ddc61-8f85-45ef-ad5f-f40e557afb17)
+![스크린샷 2025-02-17 오후 9 20 22](https://github.com/user-attachments/assets/25cb83e1-fbce-484e-a303-dd58dcb9f5ac)
 
-### Spring 에서 사용 시
-@Authentication Handler 로 AccountDetail 데이터 조회 가능
-![스크린샷 2025-02-12 오후 9 26 28](https://github.com/user-attachments/assets/c838aeed-24dc-4a2b-8e4c-9db6254fe18a)
 
-### 전체 curl 샘플
+## 2) Login 후 받은 Token 설정 (토큰 발급 후 3시간동안 유효)
 
-> ```bash
-> curl -X 'POST' \
->   'http://localhost:10001/api/v1/p/user/authentication' \
->   -H 'accept: application/json;charset=UTF-8' \
->   -H 'Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJ1c2VySWQiOiIyOTM4NDc1NjIzNDI4NzQyMzkiLCJyb2xlIjoiUk9MRV9BRE1JTiIsImlhdCI6MTczOTI4NzQzN30.jigVOsC46oOlpheh57VVa22P6LTo8lE7SCRuspTI5KaI63QB0u7pUSrvl2GftF_t
+![스크린샷 2025-02-17 오후 9 21 19](https://github.com/user-attachments/assets/a3711379-5439-4384-b36c-e5659e5c2dd1)
+
+
+## 3) `/api/v1/p/user/** API` 사용
 
 
 
