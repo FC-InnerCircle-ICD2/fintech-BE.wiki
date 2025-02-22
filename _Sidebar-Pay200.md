@@ -46,7 +46,7 @@
 <summary>❗ Error Handling</summary>
 <div markdown="1">
 
-- [작성중 🚨 공통 에러 케이스 및 원인](./Error-Handling/Common-Errors)
+- [🚨 공통 에러 케이스 및 원인](./🚨-공통-에러-케이스)
 - [작성중 🛠️ 에러 디버깅 가이드](./Error-Handling/Debugging-Guide)
 - [작성중 ❓ Troubleshooting FAQ](./Error-Handling/Troubleshooting-FAQ)
 
